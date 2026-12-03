@@ -36,13 +36,15 @@
   <img src="https://img.shields.io/badge/CSS3-30253E?style=for-the-badge&logo=css&logoColor=B9ABEF" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-30253E?style=for-the-badge&logo=javascript&logoColor=F4C3DF" alt="JavaScript" />
   <img src="https://img.shields.io/badge/PHP-30253E?style=for-the-badge&logo=php&logoColor=D9A7F4" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-30253E?style=for-the-badge&logo=openjdk&logoColor=F4A7D0" alt="Java" />
+
 
 </p>
 
 
 <p>
   <img src="https://img.shields.io/badge/Django-30253E?style=for-the-badge&logo=django&logoColor=F4A7D0" alt="Django" />
-  <img src="https://img.shields.io/badge/CodeIgniter-30253E?style=for-the-badge&logo=codeigniter&logoColor=F4C3DF" alt="CodeIgniter" />
+  <img src="https://img.shields.io/badge/Vue.js-30253E?style=for-the-badge&logo=vuedotjs&logoColor=B9ABEF" alt="Vue.js" />
   <img src="https://img.shields.io/badge/SQLite-30253E?style=for-the-badge&logo=sqlite&logoColor=D9A7F4" alt="SQLite" />
   <img src="https://img.shields.io/badge/MySQL-30253E?style=for-the-badge&logo=mysql&logoColor=F4A7D0" alt="MySQL" />
   <img src="https://img.shields.io/badge/OR--Tools-30253E?style=for-the-badge&logo=google&logoColor=B9ABEF" alt="OR-Tools" />
