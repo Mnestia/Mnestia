@@ -1,7 +1,8 @@
 <div align="center">
 
   <!-- Ganti src dengan link GIF Cyrene kamu (bisa dari Tenor/Giphy atau upload ke repo) -->
-  <img src="https://media1.tenor.com/m/0fZw3Cvc_EsAAAAC/cyrene-hsr.gif" alt="Cyrene - Hello World" width="600" style="border-radius: 12px;" />
+  <img src="./assets/cyrene.gif" alt="Cyrene - Hello World" width="600" />
+
 
 
   <!-- Efek typing "Hello, World!" warna pink pastel ala Cyrene -->
