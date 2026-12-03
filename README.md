@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Ganti src dengan link GIF Cyrene kamu (bisa dari Tenor/Giphy atau upload ke repo) -->
-  <img src="./assets/cyrene.gif" alt="Cyrene - Hello World" width="600" />
+  <img src="./assets/cyrene.gif" alt="Cyrene - Hello World" width="100%" />
 
 
 
